@@ -6,13 +6,16 @@ Install the following development tools. Links are provided with instructions fo
 
 - Java 8 (via OpenJDK8)
   - [Windows]()
-  - [Unix]()
+  - [Mac]()
+  - [Linux]()
 - Maven 3
   - [Windows]()
-  - [Unix]()
+  - [Mac]()
+  - [Linux]()
 - npm (version 6.12.0)
   - [Windows]()
-  - [Unix]()
+  - [Mac]()
+  - [Linux]()
 
 ## Development Tools
 
