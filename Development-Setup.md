@@ -4,7 +4,7 @@ Welcome to the GauchoCourses wiki!
 
 ### Build and Runtime tools
 
-Install the following tools to start contributing.
+You will need to install the following tools. These are used to build and run the application locally.
 
 - Java 8 (via OpenJDK8)
   - [Windows]()
