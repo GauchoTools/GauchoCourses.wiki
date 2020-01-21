@@ -1,5 +1,3 @@
-Welcome to the GauchoCourses wiki!
-
 ## Environment Setup
 
 ### Build and Runtime tools
