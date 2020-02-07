@@ -13,9 +13,3 @@ Use the pages on the right to learn about the project and how to contribute. If 
   - Link to github issue (if applicable)
   - Run and pass tests
   - PR should be to stage branch, not master
-- General steps for...
-  - Adding a Schedule implementation
-  - Adding a backend REST API
-  - Adding a Vue component
-  - **For all the above**: How to write unit tests
-
