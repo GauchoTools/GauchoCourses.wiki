@@ -1,6 +1,7 @@
 ## Frontend
 
-- TODO
+- [Vue.js v2 Reference Docs](https://vuejs.org/v2/api/)
+- [Vue.js v2 Cookbook](https://vuejs.org/v2/cookbook/)
 
 ## Backend
 
