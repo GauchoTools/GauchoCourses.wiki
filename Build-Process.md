@@ -4,11 +4,11 @@ The project is structured as two Maven modules, `frontend` and `backend`. These 
 
 Running `mvn install` from the root directory will test and build both the frontend and backend projects into a single, executable JAR file. If any test cases fail, the build will also fail.
 
-## Backend build
+### Backend Build
 
 TODO
 
-## Frontend Build
+### Frontend Build
 
 The Vue frontend is built using [Webpack]() and the resulting static files are copied into the `backend/resources/`.
 
