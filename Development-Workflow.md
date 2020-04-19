@@ -1,24 +1,19 @@
-## Using the Node Server
+## Using the [WebPack Development Server](https://webpack.js.org/configuration/dev-server/)
 
-From the frontend directory, run `npm run serve`. This will start a local development server on port `8080`. This server will hot reload your changes to any files under `frontend/`. This is all you need if you're making any changes that don't require the backend.
+From the frontend directory, run `npm run serve`. This will start a local development server at [`http://localhost:8080`](http://localhost:8080). This server will hot reload your changes to any files under `frontend/` when you save them. By default, the development server will use the backend on the staging server. The configuration for this is in `frontend/vue.config.js`.
 
-Usually you **will** want to run the backend so you can play with your changes against mock data. 
+## Running the backend locally
 
-1. Open a new terminal
-1. `cd` to `backend/`
-1. Run `mvn spring-boot:run`
+If you are making changes to the backend, you will probably want to run it locally so you can validate your changes. Run the commands below to start the backend server.
 
-This will start the backend on port 8088 (notice it's not the same port as the frontend). The Node development server is configured to proxy any frontend requests with `/api/...` to port 8088.
+```
+cd backend
+mvn spring-boot:run
+```
+
+This will start the backend at [`http://localhost:8088`](http://localhost:8088). Notice that this port is different from the one used by the Webpack dev server. 
 
 ## Contributing to the frontend
-
-1. Create component
-1. Write tests
-1. Run tests
-1. Publish Branch, open Pull Request
-1. Repeat
-
-## Contributing to the backend
 
 1. Create component
 1. Write tests
