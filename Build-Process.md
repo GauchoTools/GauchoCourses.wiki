@@ -6,7 +6,7 @@ Running `mvn install` from the root directory will test and build both the front
 
 ### Maven profiles
 
-Maven's profile feature allows us to specify different configuration for local, staging, or production builds. Under `backend/src/main/resources/` there are configuration files for each of the Maven profiles.
+Maven's [profile feature](http://maven.apache.org/guides/introduction/introduction-to-profiles.html) allows us to specify different configuration for local, staging, or production builds. Under `backend/src/main/resources/` there are configuration files for each of the Maven profiles. For more information how this is configured, see [this section](https://www.baeldung.com/spring-profiles#maven-profile).
 
 ## Continuous Integration
 
@@ -15,3 +15,8 @@ Every Pull Request opened to the master branch will test and build the full buil
 ## Continuous Delivery
 
 The production and staging sites are hosted on Azure App Service. When a Pull Request is merged into master, a final build is kicked off and the .jar is deployed to a staging slot on the Azure App Service.
+
+## Relevant Links
+
+- [GitHub Actions](https://github.com/features/actions)
+- [App Service Deployment Slots](https://docs.microsoft.com/en-us/azure/app-service/deploy-staging-slots) 
